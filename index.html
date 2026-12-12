@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio — Planning &amp; Architecture</title>
+<meta name="description" content="Urban planning and architecture studio: master plans, site plans and buildings, drawn by hand and grown into places people live in.">
+<meta property="og:title" content="Studio — Planning &amp; Architecture">
+<meta property="og:description" content="We plan the city before it is built.">
+<meta property="og:image" content="media/img/02-l.webp">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/img/01-l.webp" fetchpriority="high">
+<link rel="preload" as="image" href="media/vid/film-poster.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#top" aria-label="Home">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 88V32l38-20 38 20v56M30 88V46h40v42M12 88h76"/><circle cx="50" cy="30" r="3.2"/></svg>
+    <span><b data-name>STUDIO</b><i>Planning · Architecture</i></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Work</a><a href="#plans">Site plans</a><a href="#process">Process</a><a href="#studio">Studio</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="pill menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="lines"><i></i><i></i><i></i></span><span class="lbl">MENU</span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu-img" aria-hidden="true"><img src="media/img/10-l.webp" alt="" loading="lazy"></div>
+  <nav class="menu-links" aria-label="Menu">
+    <a href="#top"><span>01</span>Home</a>
+    <a href="#work"><span>02</span>Work</a>
+    <a href="#plans"><span>03</span>Site plans</a>
+    <a href="#process"><span>04</span>Process</a>
+    <a href="#studio"><span>05</span>Studio</a>
+    <a href="#services"><span>06</span>Services</a>
+    <a href="#contact"><span>07</span>Contact</a>
+  </nav>
+  <div class="menu-foot"><a href="mailto:hello@example.com">hello@example.com</a><span>Instagram · LinkedIn · Behance</span></div>
+</div>
+
+<main id="top">
+
+<section class="hero" id="hero" aria-label="Intro">
+  <div class="stage" id="stage">
+    <img class="layer still s01" id="h01" src="media/img/01-l.webp" alt="Hero" fetchpriority="high">
+    <canvas class="layer" id="rise" aria-hidden="true"></canvas>
+    <img class="layer still s02" id="h02" alt="" aria-hidden="true">
+    <img class="layer still s05" id="h05" alt="" aria-hidden="true">
+    <canvas class="layer pencil" id="pencil" aria-hidden="true"></canvas>
+    <div class="layer shade"></div>
+    <div class="hcopy" id="c1">
+      <p class="eyebrow">Urban planning &amp; architecture</p>
+      <h1>We plan the city<br>before it is <em>built.</em></h1>
+      <p class="lead">Master plans, site plans and buildings, drawn by hand and grown into places people live in.</p>
+    </div>
+    <div class="hcopy" id="c2"><p class="eyebrow">Scroll to build</p><h2 class="h1">Every line becomes<br>a <em>street.</em></h2></div>
+    <div class="hcopy" id="c3"><p class="eyebrow">Into the streets</p><h2 class="h1">Walk the plan at<br>eye level.</h2><a class="btn" href="#work"><i></i>See the work</a></div>
+    <div class="tip" id="tip"><i></i><span>Move to draw · click to mark a plot</span></div>
+    <div class="plotcard" id="plotcard" hidden><span class="k">Plot</span><b></b><span class="r"></span></div>
+    <div class="scrollcue" id="cue">SCROLL</div>
+    <button class="pill replay" id="replay" hidden><i></i><span class="lbl">PLAY FILM</span></button>
+    <div class="film" id="film" aria-label="Studio film">
+      <video id="fv" muted playsinline preload="auto" data-src="media/vid/film"></video>
+      <div class="film-logo" id="flogo" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><path d="M12 88V32l38-20 38 20v56M30 88V46h40v42M12 88h76"/><circle cx="50" cy="30" r="3.2"/></svg>
+        <b data-name>STUDIO</b><i>Planning · Architecture</i>
+      </div>
+      <div class="film-load" id="fload"><i></i></div>
+      <button class="pill film-skip" id="fskip"><span class="lbl">SKIP FILM</span></button>
+      <div class="film-bar"><i id="fbar"></i></div>
+    </div>
+    <div class="hbar"><i id="hbar"></i></div>
+  </div>
+</section>
+
+<section class="build sec" id="build">
+  <div class="wrap two">
+    <div class="txt rv">
+      <p class="eyebrow">Try it</p>
+      <h2>Click the plot.<br>Watch it <em>build.</em></h2>
+      <p class="lead">Every project starts as a footprint on paper. Mark the plot in red and the building stands up from its own drawing.</p>
+      <button class="btn" id="buildBtn"><i></i><span>Build plot 14</span></button>
+    </div>
+    <div class="buildfig rv" id="buildFig">
+      <img class="b0" src="media/img/04e-l.webp" alt="A white site plan with one plot circled in red" loading="lazy">
+      <div class="bcut" id="bcut"><img src="media/img/04-cut.webp" alt="" loading="lazy"></div>
+      <button class="hot" id="hot" aria-label="Build the circled plot"><i></i></button>
+      <div class="bcard" id="bcard"><span class="k">Plot 14 · Mixed use</span><b>Riverside Block</b><span class="r"><em>6 floors</em><em>12,400 m²</em><em>2025</em></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="studio sec" id="studio">
+  <div class="wrap two flip">
+    <figure class="big rv"><img src="media/img/06-l.webp" alt="Studio" loading="lazy"></figure>
+    <div class="txt rv">
+      <p class="eyebrow">The studio</p>
+      <h2>Sleeves up.<br>Pencil <em>down.</em></h2>
+      <p class="lead">I plan neighbourhoods, campuses and single buildings, from the first site visit to the last drawing on the wall. Every scheme is drawn by hand first, then tested as a white model before a single line goes to the computer.</p>
+      <div class="facts"><div><b>Founded</b>2017</div><div><b>Based in</b>Your city</div><div><b>Working</b>Worldwide</div></div>
+    </div>
+  </div>
+</section>
+<section class="eye" aria-label="Every line has a reason">
+  <img class="par" src="media/img/07-l.webp" alt="Detail" loading="lazy">
+  <p class="quote rv">Every line<br>has a <em>reason.</em></p>
+</section>
+
+<section class="process sec" id="process">
+  <div class="wrap">
+    <div class="head rv"><p class="eyebrow">Process</p><h2>Four steps from<br>empty land to <em>place.</em></h2></div>
+    <div class="steps">
+      <div class="pfig" id="pfig">
+        <img class="on" src="media/img/10-l.webp" alt="A master plan, half drawing and half white model" loading="lazy">
+        <img src="media/img/08-l.webp" alt="A red divider measuring a plot on the site plan" loading="lazy">
+        <img src="media/img/03-l.webp" alt="A hand drawing a red line on the site plan" loading="lazy">
+        <img src="media/img/02-l.webp" alt="White model buildings rising out of the site plan" loading="lazy">
+      </div>
+      <ol class="plist">
+        <li class="on" data-i="0"><span>01</span><div><h3>Read the site</h3><p>Walk it, map it, listen to it: sun, slope, water, streets and the people already there.</p></div></li>
+        <li data-i="1"><span>02</span><div><h3>Measure</h3><p>Plots, setbacks, heights and density, tested against the rules and the budget before anything is drawn.</p></div></li>
+        <li data-i="2"><span>03</span><div><h3>Draw</h3><p>Streets first, then blocks, then buildings. Every option drawn by hand on one shared plan.</p></div></li>
+        <li data-i="3"><span>04</span><div><h3>Build</h3><p>The plan becomes a white model, then drawings for permits, then a place people live in.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="work sec" id="work">
+  <div class="wrap">
+    <div class="head row rv"><div><p class="eyebrow">Selected work</p><h2>Projects</h2></div><p class="lead small">Hover a project to see its plan. Click to open it.</p></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="plans sec" id="plans">
+  <div class="wrap">
+    <div class="head row rv"><div><p class="eyebrow">Site plans</p><h2>From drawing<br>to <em>model.</em></h2></div>
+      <div class="tabs" id="tabs" role="tablist"></div></div>
+    <div class="slider rv" id="slider">
+      <img class="sa" id="sa" alt="" loading="lazy">
+      <div class="sbwrap" id="sbwrap"><img class="sb" id="sb" alt="" loading="lazy"></div>
+      <div class="sline" id="sline"><button class="knob" id="knob" aria-label="Drag to compare drawing and model"><svg viewBox="0 0 30 16"><path d="M8 2 2 8l6 6M22 2l6 6-6 6"/></svg></button></div>
+      <span class="lab l">Drawing</span><span class="lab r">Model</span>
+    </div>
+    <div class="pinfo rv" id="pinfo"></div>
+  </div>
+</section>
+
+<section class="numbers" id="numbers">
+  <img class="par" src="media/img/11-l.webp" alt="Looking up a tall white model tower among model buildings" loading="lazy">
+  <div class="stats">
+    <div class="rv"><b data-n="48">0</b><span>Master plans</span></div>
+    <div class="rv"><b data-n="1.2" data-s="M">0</b><span>m² planned</span></div>
+    <div class="rv"><b data-n="12">0</b><span>Cities</span></div>
+    <div class="rv"><b data-n="9">0</b><span>Years</span></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <video class="bgv" id="vModels" muted loop playsinline preload="none" poster="media/vid/models-poster.webp" data-src="media/vid/models"></video>
+  <div class="layer shade2"></div>
+  <div class="wrap">
+    <div class="txt rv"><p class="eyebrow">Services</p><h2>From the whole city<br>to one <em>building.</em></h2></div>
+    <ul class="slist" id="slist">
+      <li class="rv"><span>01</span><h3>Master planning</h3><p>New districts, waterfronts and campuses: streets, blocks, parks and phasing.</p></li>
+      <li class="rv"><span>02</span><h3>Site planning</h3><p>The best layout for one plot: access, parking, levels, landscape and yield.</p></li>
+      <li class="rv"><span>03</span><h3>Architecture</h3><p>Concept to permit drawings for housing, public and mixed-use buildings.</p></li>
+      <li class="rv"><span>04</span><h3>Feasibility &amp; zoning</h3><p>What can be built, how big, and what it is worth, before you buy the land.</p></li>
+      <li class="rv"><span>05</span><h3>Models &amp; visuals</h3><p>White presentation models, drawings and images for clients, councils and investors.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <video class="bgv" id="vPapers" muted loop playsinline preload="none" poster="media/vid/papers-poster.webp" data-src="media/vid/papers"></video>
+  <div class="layer shade"></div>
+  <div class="wrap two">
+    <div class="txt rv"><p class="eyebrow">Contact</p><h2>Have a site?<br>Let's <em>plan</em> it.</h2><p class="lead">Send the plot, the brief, or just an idea. I reply within two days.</p></div>
+    <form class="form rv" id="form">
+      <label><span>Name</span><input name="name" required autocomplete="name"></label>
+      <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span>Where is the site?</span><input name="site"></label>
+      <label><span>Tell me about it</span><textarea name="msg" rows="3"></textarea></label>
+      <button class="btn light" type="submit"><i></i>Start a project</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft" id="ft">
+  <img src="media/img/14-l.webp" alt="" loading="lazy" aria-hidden="true">
+  <div class="ftin">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M12 88V32l38-20 38 20v56M30 88V46h40v42M12 88h76"/><circle cx="50" cy="30" r="3.2"/></svg>
+    <b data-name>STUDIO</b><i>Planning · Architecture</i>
+  </div>
+  <div class="ftbar"><a href="mailto:hello@example.com">hello@example.com</a><span>Instagram · LinkedIn · Behance</span><span>© 2026</span></div>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Project">
+  <button class="pill close" id="mClose"><span class="x"></span><span class="lbl">CLOSE</span></button>
+  <div class="mbody" id="mbody"></div>
+</div>
+
+<div class="cursor" id="cur" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 34 9 25 29 5l6 6-20 20z" fill="#d7261e"/><path d="M6 34l3-9 6 6z" fill="#f3e3cf"/><path d="M6 34l1.2-3.6 2.4 2.4z" fill="#222"/></svg></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
